@@ -18,7 +18,7 @@
         "@wordpress/hooks": "^3.1.1",
         "chart.js": "2.9.4",
         "element-plus": "^2.9.6",
-        "glob": "^9.3.5",
+        "glob": "^15.0.9",
         "moment": "^2.29.1",
         "primevue": "^4.3.2",
         "tailwindcss": "^4.0.16",
